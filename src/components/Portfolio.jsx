@@ -3,27 +3,27 @@ import { Play } from "lucide-react";
 
 const projects = [
   {
-    title: "Neo-Fashion Launch",
+    title: "Showreel",
     category: "Social Campaign",
-    video: "/video/video6.mp4",
+    video: "/videos/showreel.mp4",
     size: "col-span-1 md:col-span-1 row-span-2", // Tall card
   },
   {
-    title: "Tech Dashboard UI",
-    category: "Visual Identity",
+    title: "Tech Video",
+    category: "Youtube Content",
     video: "/videos/video2.mp4",
     size: "col-span-1 md:col-span-1",
   },
   {
-    title: "Gaming Console Reveal",
-    category: "Product Launch",
+    title: "Gameing Documentary",
+    category: "Youtube Content",
     video: "/videos/video3.mp4",
     size: "col-span-1 md:col-span-1",
   },
   {
-    title: "Community Growth",
-    category: "Data & Strategy",
-    video: "/videos/video4.mp4",
+    title: "Rusia Ukraine War",
+    category: "Youtube Content",
+    video: "/videos/video7.mp4",
     size: "col-span-1 md:col-span-2",
   },
 ];
